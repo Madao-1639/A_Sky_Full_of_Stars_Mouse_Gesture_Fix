@@ -1,0 +1,5 @@
+# 让 exe 可复现：binutils 默认往 PE 头写构建时间戳，关掉它。
+# 这样同一份源码 + 同一套工具链每次产出的 exe 逐字节相同，
+# release 的 ZIP sha256 才稳定，闸门与用户的校验才有意义。
+[build]
+rustflags = ["-C", "link-arg=-Wl,--no-insert-timestamp"]

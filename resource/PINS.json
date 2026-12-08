@@ -1,0 +1,25 @@
+{
+  "_comment": "钉死的 sha256。闸门据此判定「原件未变 / 定版件未变」。",
+  "archives": {
+    "zh-CN/SysGraphic.arc": {
+      "original_sha256": "97e24f649e11d6dec293409663fe7cb5836dd5d50b05376c775a78d8a2e4bc13",
+      "description": "Steam 版简体中文图形归档"
+    }
+  },
+  "members": {
+    "zh-CN/SysGraphic.arc::sys_C_config_P7.pna": {
+      "original_sha256": "b7612fc78bc1908b105301bb5a3d99dd8cb98a44397c1e8d3d953e5ee0c6307d",
+      "fixed_sha256": "cb68efad1aea823a54e0ab20e4fd4098655a9fa808382ecd234a2e45c3e7da7d",
+      "size": 990075,
+      "payload": "zh-CN_sys_C_config_P7.pna",
+      "description": "手势图标组，原件升序(与引擎 14-v 取图不配套)，定版反转为降序=官方英文版序"
+    },
+    "zh-CN/SysGraphic.arc::Sys_C_Arrow.pna": {
+      "original_sha256": "a7f71d6e0ec668c8c7398a3a4d192b8a569456ed2d95147c6eaf94a557032e33",
+      "fixed_sha256": "6a32ed1f94a5d102a6d8e3237834bdd57b3710cafe3ce7a20c94e855dc27ac5b",
+      "size": 244265,
+      "payload": "zh-CN_Sys_C_Arrow.pna",
+      "description": "手势图标组，原件升序(与引擎 14-v 取图不配套)，定版反转为降序=官方英文版序"
+    }
+  }
+}

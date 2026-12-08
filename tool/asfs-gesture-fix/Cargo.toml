@@ -1,0 +1,19 @@
+[package]
+name = "asfs-gesture-fix"
+version = "1.0.0"
+edition = "2021"
+description = "A Sky Full of Stars - in-place mouse gesture icon order fix"
+license = "MIT"
+
+[[bin]]
+name = "asfs-gesture-fix"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"      # 单文件分发，体积优先
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
